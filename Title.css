@@ -1,0 +1,21 @@
+.title{
+    text-align: center;
+    color: #ffffff;
+    font-size: 50px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 70px 0 30px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.title p{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.title h2{
+    font-size: 60px;
+    color: #6f727a;
+    margin-top: 5px;
+    text-transform: none;
+    font-family: 'Courier New', Courier, monospace;
+}

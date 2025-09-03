@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Outfit:wght@100..900&family=Poppins:wght@100;400&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Martel Sans", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body{
+ background: url('assets/bg2.jpg');
+ background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center;
+}
+a{
+  text-decoration: none;
+  color: inherit;
+  line-height: 1;
+  cursor: pointer;
+}
+
+
+.btn{
+  background: #FFF;
+  color: #212121;
+  padding: 10px 16px;
+  font-size: 12px;
+  border-radius: 15px;
+  cursor: pointer;
+  border: 0;
+  outline: 0;
+}
+
+#text{
+  background: linear-gradient(rgba(31, 26, 59, 0.7), rgba(8, 0, 58, 0.7)), url('assets/bg0.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+ background-position: center;
+}
+
+#audio{
+  background: linear-gradient(rgba(31, 26, 59, 0.7), rgba(8, 0, 58, 0.7)), url('assets/bg4.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+ background-position: center;
+}
+
+#video{
+  background: linear-gradient(rgba(31, 26, 59, 0.7), rgba(8, 0, 58, 0.7)), url('assets/bg0.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+ background-position: center;
+}
+
+#multi{
+  background: linear-gradient(rgba(31, 26, 59, 0.7), rgba(8, 0, 58, 0.7)), url('assets/bg4.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+ background-position: center;
+}
